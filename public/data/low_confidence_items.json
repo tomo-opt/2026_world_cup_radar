@@ -9,7 +9,7 @@
     "language": "en",
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
-    "candidate_event_title_zh": "2026年FIFA世界杯官方赛程文章",
+    "candidate_event_title_zh": "FIFA World Cup 2026 Official Match Schedule Article",
     "candidate_summary_zh": "国际足联官方文章式赛程页面；可作为比赛赛程、场馆和结果的权威参考，但不应是唯一的自动化赛程来源"
   },
   {
@@ -22,8 +22,8 @@
     "language": "en",
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
-    "candidate_event_title_zh": "2026 年 FIFA 世界杯比分和赛程",
-    "candidate_summary_zh": "FIFA官方比分和赛程页面；比赛程文章更适合用于提供即时比分、比赛结果和即将举行的赛事"
+    "candidate_event_title_zh": "FIFA World Cup 2026 Scores & Fixtures",
+    "candidate_summary_zh": "FIFA官方比分和赛程页面；比赛程文章更适合用于显示即时比分、比赛结果和即将举行的赛事"
   },
   {
     "item_id": "norm_3",
@@ -36,7 +36,7 @@
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
     "candidate_event_title_zh": "天空体育FIFA世界杯比分和赛程",
-    "candidate_summary_zh": "用于交叉核对比赛时间和对阵情况的备用赛程来源；如果 FIFA 页面难以解析，则此来源很有用"
+    "candidate_summary_zh": "用于交叉核对比赛时间和对阵的备用赛程来源；如果 FIFA 页面难以解析，则此来源很有用"
   },
   {
     "item_id": "norm_4",
@@ -49,7 +49,7 @@
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
     "candidate_event_title_zh": "ESPN 2026年FIFA世界杯赛程",
-    "candidate_summary_zh": "Media schedule article; useful as fallback/cross-check but not primary official source"
+    "candidate_summary_zh": "媒体日程安排文章；可作为备选/交叉核对的有用信息，但并非主要官方来源"
   },
   {
     "item_id": "norm_53",
@@ -62,7 +62,7 @@
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
     "candidate_event_title_zh": "ESPN足球RSS订阅信息页",
-    "candidate_summary_zh": "Use it to locate specific ESPN soccer feeds; not itself a news feed"
+    "candidate_summary_zh": "使用它来查找特定的 ESPN 足球资讯；它本身不是资讯源"
   },
   {
     "item_id": "norm_54",
@@ -75,7 +75,7 @@
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
     "candidate_event_title_zh": "世界杯",
-    "candidate_summary_zh": "最新消息、更新和视频亮点美国以出色的表现开启世界杯征程——但他们最终能否跻身豪强之列？"
+    "candidate_summary_zh": "Latest News, Updates & Video Highlights USA start World Cup in style - but will they finally join the elite?"
   },
   {
     "item_id": "norm_109",
@@ -91,19 +91,6 @@
     "candidate_summary_zh": "Latest World Cup 2026 news, comment and analysis from the Guardian, the worlds leading liberal voice"
   },
   {
-    "item_id": "norm_113",
-    "source_id": "media_guardian_football_worldcup2026",
-    "source_name": "The Guardian Football Worldcup 2026 Page",
-    "title": "Cyle Larin’s strike unleashes joy and saves Canada from the curse of ‘almost’",
-    "summary": "For the first time in the history of the men’s World Cup, Les Rouges have a point. It lifted pressure on a team scarred by disappointment on the biggest stage",
-    "url": "https://www.theguardian.com/football/2026/jun/12/cyle-larin-canada-world-cup-goal",
-    "language": "en",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "Cyle Larin 的进球点燃了喜悦，让加拿大摆脱了“差点”的魔咒",
-    "candidate_summary_zh": "For the first time in the history of the men’s World Cup, Les Rouges have a point"
-  },
-  {
     "item_id": "norm_163",
     "source_id": "media_sky_sports_football",
     "source_name": "Sky Sports Football",
@@ -114,7 +101,7 @@
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
     "candidate_event_title_zh": "Football Games, Results, Scores, Transfers, News | Sky Sports",
-    "candidate_summary_zh": "Sky Sports Football - Live games, scores, latest football news, transfers, results, fixtures and team news from the Premier to the Champions League"
+    "candidate_summary_zh": "Sky Sports足球——从英超到欧冠的现场比赛、比分、最新足球新闻、转会、赛果、赛程和球队新闻"
   },
   {
     "item_id": "norm_188",
@@ -141,6 +128,19 @@
     "next_action": "needs_manual_review",
     "candidate_event_title_zh": "Football News | Sky Sports",
     "candidate_summary_zh": "Watch the best live coverage of your favourite sports: Football, Golf, Rugby, Cricket, Tennis, F1, Boxing, plus the latest sports news, transfers & scores"
+  },
+  {
+    "item_id": "norm_205",
+    "source_id": "media_espn_deportes_futbol",
+    "source_name": "ESPN Deportes Fútbol",
+    "title": "ESPN Deportes - Stream deportes en vivo y ESPN originales",
+    "summary": "Con ESPN Deportes puedes stream deportes en vivo e ESPN originales, ve las repeticiones de los partidos más recientes y los resúmenes; además, accesa a la programación especial de ESPN.",
+    "url": "https://www.espndeportes.com/watch",
+    "language": "es",
+    "reason": "general_discussion_only",
+    "next_action": "needs_manual_review",
+    "candidate_event_title_zh": "ESPN Deportes - 观看体育赛事直播和 ESPN 原创节目",
+    "candidate_summary_zh": "Con ESPN Deportes puedes stream deportes en vivo e ESPN originales, ve las repeticiones de los partidos más recientes y los resúmenes; además, accesa a la programación especial de ESPN"
   },
   {
     "item_id": "norm_250",
