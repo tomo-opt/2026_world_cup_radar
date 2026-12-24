@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T16:53:36.212Z",
+  "generated_at": "2026-12-24T21:59:24.009Z",
   "total_sources": 102,
   "enabled_sources": 102,
-  "success_sources": 86,
-  "failed_sources": 16,
-  "included_in_frontend_sources": 7,
-  "success_rate": 84.31,
+  "success_sources": 85,
+  "failed_sources": 17,
+  "included_in_frontend_sources": 37,
+  "success_rate": 83.33,
   "target_success_rate": 60,
   "items": [
     {
@@ -519,7 +519,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_bbc_sport_football",
@@ -545,7 +545,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_guardian_football_worldcup2026",
@@ -569,7 +569,7 @@
       "failure_category": "html_parse_no_items",
       "failure_reason": "No usable HTML items found",
       "next_action": "建议补充站点专用 selector、JSON-LD 或 sitemap 规则。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_guardian_football",
@@ -629,7 +629,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_sky_sports_football_news",
@@ -663,7 +663,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_reuters_soccer",
@@ -757,7 +757,7 @@
       "failure_category": "html_parse_no_items",
       "failure_reason": "No usable HTML items found",
       "next_action": "建议补充站点专用 selector、JSON-LD 或 sitemap 规则。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_as_futbol",
@@ -792,7 +792,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_as_futbol_mundial2026",
@@ -816,7 +816,7 @@
       "failure_category": "html_parse_no_items",
       "failure_reason": "No usable HTML items found",
       "next_action": "建议补充站点专用 selector、JSON-LD 或 sitemap 规则。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_marca_futbol",
@@ -852,7 +852,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_marca_futbol_noticias",
@@ -888,7 +888,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_lequipe_football",
@@ -912,7 +912,7 @@
       "failure_category": "html_parse_no_items",
       "failure_reason": "No usable HTML items found",
       "next_action": "建议补充站点专用 selector、JSON-LD 或 sitemap 规则。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_lequipe_football_coupedumonde",
@@ -936,7 +936,7 @@
       "failure_category": "html_parse_no_items",
       "failure_reason": "No usable HTML items found",
       "next_action": "建议补充站点专用 selector、JSON-LD 或 sitemap 规则。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_kicker_fussball",
@@ -948,13 +948,24 @@
       "batch": "expanded",
       "crawl_mode": "html_list",
       "attempted_strategies": [
+        "html_list",
+        "json_ld",
         "sitemap"
       ],
       "successful_strategy": null,
       "fetched_count": 0,
       "valid_items_count": 0,
       "discarded_count": 0,
-      "discovered_feeds": [],
+      "discovered_feeds": [
+        "https://www.kicker.de/feed",
+        "https://www.kicker.de/rss",
+        "https://www.kicker.de/rss.xml",
+        "https://www.kicker.de/feed.xml",
+        "https://www.kicker.de/football/rss",
+        "https://www.kicker.de/soccer/rss",
+        "https://www.kicker.de/world-cup/rss",
+        "https://www.kicker.de/feed/"
+      ],
       "discovered_sitemaps": [],
       "status": "partial",
       "failure_category": "html_parse_no_items",
@@ -994,7 +1005,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_globo_esporte_copadomundo",
@@ -1028,7 +1039,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_ole_argentina_mundial 2026",
@@ -1062,7 +1073,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "forum_reddit_soccer",
@@ -1088,7 +1099,7 @@
       "failure_category": null,
       "failure_reason": "HTTP 404",
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "forum_reddit_football",
@@ -1114,7 +1125,7 @@
       "failure_category": null,
       "failure_reason": "HTTP 429",
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "forum_reddit_worldcup",
@@ -1140,7 +1151,7 @@
       "failure_category": null,
       "failure_reason": "HTTP 429",
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "social_mastodon_worldcup",
@@ -1233,7 +1244,7 @@
         "rss_direct"
       ],
       "successful_strategy": "rss_direct",
-      "fetched_count": 20,
+      "fetched_count": 18,
       "valid_items_count": 20,
       "discarded_count": 0,
       "discovered_feeds": [
@@ -1308,7 +1319,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_daily_mail_worldcup",
@@ -1346,7 +1357,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_fourfourtwo_news",
@@ -1382,7 +1393,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_transfermarkt_news",
@@ -1395,12 +1406,13 @@
       "crawl_mode": "html_list",
       "attempted_strategies": [
         "html_list",
-        "json_ld"
+        "json_ld",
+        "sitemap"
       ],
-      "successful_strategy": "html_list",
+      "successful_strategy": null,
       "fetched_count": 4,
-      "valid_items_count": 2,
-      "discarded_count": 3,
+      "valid_items_count": 0,
+      "discarded_count": 0,
       "discovered_feeds": [
         "https://www.transfermarkt.co.uk/feed",
         "https://www.transfermarkt.co.uk/rss",
@@ -1412,11 +1424,11 @@
         "https://www.transfermarkt.co.uk/feed/"
       ],
       "discovered_sitemaps": [],
-      "status": "ok",
-      "failure_category": null,
-      "failure_reason": null,
-      "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "status": "partial",
+      "failure_category": "html_parse_no_items",
+      "failure_reason": "No usable HTML items found",
+      "next_action": "建议补充站点专用 selector、JSON-LD 或 sitemap 规则。",
+      "included_in_frontend": true
     },
     {
       "source_id": "media_the_sun_world_cup",
@@ -1468,8 +1480,8 @@
       ],
       "successful_strategy": "html_list",
       "fetched_count": 25,
-      "valid_items_count": 23,
-      "discarded_count": 25,
+      "valid_items_count": 21,
+      "discarded_count": 23,
       "discovered_feeds": [
         "https://sports.yahoo.com/rss/",
         "https://sports.yahoo.com/feed",
@@ -1486,7 +1498,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_one_football_world_cup",
@@ -1521,7 +1533,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_si_world_cup",
@@ -1538,7 +1550,7 @@
       ],
       "successful_strategy": "html_list",
       "fetched_count": 1,
-      "valid_items_count": 24,
+      "valid_items_count": 23,
       "discarded_count": 24,
       "discovered_feeds": [
         "https://www.si.com/feed",
@@ -1555,7 +1567,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_nbc_sports_world_cup",
@@ -1590,7 +1602,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_goal_world_cup",
@@ -1624,7 +1636,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_fox_sports_world_cup",
@@ -2691,8 +2703,8 @@
       ],
       "successful_strategy": "html_list",
       "fetched_count": 25,
-      "valid_items_count": 18,
-      "discarded_count": 20,
+      "valid_items_count": 16,
+      "discarded_count": 18,
       "discovered_feeds": [
         "https://www.beinsports.com/feed",
         "https://www.beinsports.com/rss",
@@ -2708,7 +2720,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_supersport_football",
@@ -2742,7 +2754,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_abola_futebol",
@@ -2777,7 +2789,7 @@
       "failure_category": null,
       "failure_reason": null,
       "next_action": "已抓到有效条目，可继续优化相关性。",
-      "included_in_frontend": false
+      "included_in_frontend": true
     },
     {
       "source_id": "media_voetbalinternational",
