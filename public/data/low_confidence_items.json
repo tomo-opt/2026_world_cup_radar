@@ -9,8 +9,8 @@
     "language": "en",
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
-    "candidate_event_title_zh": "FIFA World Cup 2026 Official Match Schedule Article",
-    "candidate_summary_zh": "FIFA official article-style schedule page; useful as authoritative reference for match schedule, venues and results, but should not be the only automated fixture source"
+    "candidate_event_title_zh": "2026年FIFA世界杯官方赛程文章",
+    "candidate_summary_zh": "国际足联官方文章式赛程页面；可作为比赛赛程、场馆和结果的权威参考，但不应是唯一的自动化赛程来源"
   },
   {
     "item_id": "norm_2",
@@ -23,7 +23,7 @@
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
     "candidate_event_title_zh": "FIFA World Cup 2026 Scores & Fixtures",
-    "candidate_summary_zh": "Official FIFA scores and fixtures page; better candidate for live scores, results and upcoming fixtures than the schedule article"
+    "candidate_summary_zh": "FIFA官方比分和赛程页面；比赛程文章更适合用于显示即时比分、结果和即将举行的赛事"
   },
   {
     "item_id": "norm_3",
@@ -35,7 +35,7 @@
     "language": "en",
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
-    "candidate_event_title_zh": "Sky Sports FIFA World Cup Scores & Fixtures",
+    "candidate_event_title_zh": "天空体育 FIFA世界杯比分和赛程",
     "candidate_summary_zh": "Secondary fixture source for cross-checking match times and matchups; useful if FIFA page is difficult to parse"
   },
   {
@@ -48,8 +48,8 @@
     "language": "en",
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
-    "candidate_event_title_zh": "ESPN 2026 FIFA World Cup Match Schedule",
-    "candidate_summary_zh": "Media schedule article; useful as fallback/cross-check but not primary official source"
+    "candidate_event_title_zh": "ESPN 2026年FIFA世界杯赛程",
+    "candidate_summary_zh": "媒体日程安排文章；可作为备选/交叉核对之用，但并非主要官方来源"
   },
   {
     "item_id": "norm_53",
@@ -61,7 +61,7 @@
     "language": "en",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "ESPN Soccer RSS Feeds Info Page",
+    "candidate_event_title_zh": "ESPN足球RSS订阅源信息页",
     "candidate_summary_zh": "Use it to locate specific ESPN soccer feeds; not itself a news feed"
   },
   {
@@ -74,8 +74,21 @@
     "language": "en",
     "reason": "page_reference_only",
     "next_action": "needs_selector_improvement",
-    "candidate_event_title_zh": "FIFA World Cup 2026",
-    "candidate_summary_zh": "Latest News, Updates & Video Highlights USA start World Cup in style - but will they finally join the elite?"
+    "candidate_event_title_zh": "世界杯",
+    "candidate_summary_zh": "最新消息、更新和视频亮点美国以出色的表现开启世界杯征程——但他们最终能否跻身精英行列？"
+  },
+  {
+    "item_id": "norm_101",
+    "source_id": "media_bbc_sport_football",
+    "source_name": "BBC Sport Football",
+    "title": "Football Daily",
+    "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
+    "language": "en",
+    "reason": "general_discussion_only",
+    "next_action": "needs_manual_review",
+    "candidate_event_title_zh": "足球日报",
+    "candidate_summary_zh": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?"
   },
   {
     "item_id": "norm_108",
@@ -88,7 +101,7 @@
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
     "candidate_event_title_zh": "World Cup 2026 | The Guardiandouble quotation markdouble quotation mark",
-    "candidate_summary_zh": "Latest World Cup 2026 news, comment and analysis from the Guardian, the worlds leading liberal voice"
+    "candidate_summary_zh": "来自世界领先的自由派媒体《卫报》的最新2026年世界杯新闻、评论和分析"
   },
   {
     "item_id": "norm_162",
@@ -130,6 +143,19 @@
     "candidate_summary_zh": "Watch the best live coverage of your favourite sports: Football, Golf, Rugby, Cricket, Tennis, F1, Boxing, plus the latest sports news, transfers & scores"
   },
   {
+    "item_id": "norm_232",
+    "source_id": "media_espn_deportes_futbol_mundial",
+    "source_name": "ESPN Deportes Fútbol Mundial",
+    "title": "¿Cómo fue el desempeño de Oliver Sonne ante Haití y España?",
+    "summary": "La selección peruana ganó un partido y perdió otro, en ambos jugó el danés-peruano.",
+    "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/16818546/asi-jugo-oliver-sonne-los-amistosos-de-peru-vs-haiti-vs-espana",
+    "language": "es",
+    "reason": "general_discussion_only",
+    "next_action": "needs_manual_review",
+    "candidate_event_title_zh": "奥利弗·索内（Oliver Sonne）在对阵海地和西班牙的比赛中表现如何？",
+    "candidate_summary_zh": "秘鲁国家队赢了一场比赛，输了另一场，丹麦裔秘鲁球员在这两场比赛中均有上场。"
+  },
+  {
     "item_id": "norm_249",
     "source_id": "media_as_futbol",
     "source_name": "AS Fútbol",
@@ -169,19 +195,6 @@
     "candidate_summary_zh": "Fútbol"
   },
   {
-    "item_id": "norm_310",
-    "source_id": "media_marca_futbol",
-    "source_name": "Marca Fútbol",
-    "title": "José Ignacio Navarro: \"Es un motivo de orgullo estar aquí sentado\"",
-    "summary": "",
-    "url": "https://www.marca.com/futbol/sevilla/2026/06/12/jose-ignacio-navarro-motivo-orgullo-sentado.html",
-    "language": "es",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "何塞·伊格纳西奥·纳瓦罗（José Ignacio Navarro）：能坐在这里，我感到很自豪。",
-    "candidate_summary_zh": "何塞·伊格纳西奥·纳瓦罗（José Ignacio Navarro）：能坐在这里，我感到很自豪。"
-  },
-  {
     "item_id": "norm_324",
     "source_id": "media_marca_futbol_noticias",
     "source_name": "Marca Fútbol Noticias",
@@ -195,19 +208,6 @@
     "candidate_summary_zh": "Fútbol"
   },
   {
-    "item_id": "norm_335",
-    "source_id": "media_marca_futbol_noticias",
-    "source_name": "Marca Fútbol Noticias",
-    "title": "José Ignacio Navarro: \"Es un motivo de orgullo estar aquí sentado\"",
-    "summary": "",
-    "url": "https://www.marca.com/futbol/sevilla/2026/06/12/jose-ignacio-navarro-motivo-orgullo-sentado.html",
-    "language": "es",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "何塞·伊格纳西奥·纳瓦罗（José Ignacio Navarro）：能坐在这里，我感到很自豪。",
-    "candidate_summary_zh": "何塞·伊格纳西奥·纳瓦罗（José Ignacio Navarro）：能坐在这里，我感到很自豪。"
-  },
-  {
     "item_id": "norm_349",
     "source_id": "media_lequipe_football",
     "source_name": "L'Équipe Football",
@@ -217,47 +217,8 @@
     "language": "fr",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "足球 - 最新资讯、转会市场、新闻和视频直播",
-    "candidate_summary_zh": "在L'Équipe上查看所有足球新闻"
-  },
-  {
-    "item_id": "norm_350",
-    "source_id": "media_lequipe_football",
-    "source_name": "L'Équipe Football",
-    "title": "Entraîneur-joueur au Luxembourg, ancien adjoint francophile de Nagelsmann et adepte du 3-4-3  : qui est Dino Toppmöller, le futur entraîneur du RC Lens",
-    "summary": "Le prochain entraîneur du RC Lens, l'Allemand Dino Toppmöller, parle couramment français et a été le confident des Bleus du Bayern Munich du temps de Julian Nagelsmann, dont il fut un adjoint précieux.",
-    "url": "https://www.lequipe.fr/Football/Article/Entraineur-joueur-au-luxembourg-ancien-adjoint-de-nagelsmann-et-adepte-du-3-4-3-qui-est-dino-toppmoller-le-futur-entraineur-du-rc-lens/1684234",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "在卢森堡担任球员兼教练，曾是纳格尔斯曼的亲法助教，也是 3-4-3 阵型的拥趸：这位迪诺·托普默勒（Dino Toppmöller）是谁，他将成为朗斯足球俱乐部的下一任主教练。",
-    "candidate_summary_zh": "朗斯足球俱乐部的下一任主教练是德国人迪诺·托普默勒（Dino Toppmöller），他法语流利，曾是尤利安·纳格尔斯曼（Julian Nagelsmann）在拜仁慕尼黑执教时的心腹，也是他的一名得力助手。"
-  },
-  {
-    "item_id": "norm_352",
-    "source_id": "media_lequipe_football",
-    "source_name": "L'Équipe Football",
-    "title": "Mercato : Bradley Barcola ne sera pas retenu par le PSG, contrairement à Ousmane Dembélé",
-    "summary": "À deux ans de la fin de son contrat, Bradley Barcola n'a toujours pas prolongé et ne semble pas proche de le faire. Le PSG n'est pas si fermé à un départ. Le double champion d'Europe souhaite en revanche prolonger son Ballon d'Or, Ousmane Dembélé.",
-    "url": "https://www.lequipe.fr/Football/Article/Mercato-bradley-barcola-ne-sera-pas-retenu-par-le-psg-contrairement-a-ousmane-dembele/1684064",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "转会市场：与奥斯曼·登贝莱（Ousmane Dembélé）不同，巴黎圣日耳曼不会留住布拉德利·巴尔科拉（Bradley Barcola）",
-    "candidate_summary_zh": "距离合同到期还有两年，布拉德利·巴尔科拉（Bradley Barcola）仍未续约，且似乎也并不打算续约。"
-  },
-  {
-    "item_id": "norm_358",
-    "source_id": "media_lequipe_football",
-    "source_name": "L'Équipe Football",
-    "title": "De l'euphorie à la prudence",
-    "summary": "",
-    "url": "https://www.lequipe.fr/Football/Article/De-la-fievre-de-mars-aux-hesitations-de-juin-pourquoi-l-euphorie-est-retombee-autour-des-bleus/1684367",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "从狂喜到谨慎",
-    "candidate_summary_zh": "从狂喜到谨慎"
+    "candidate_event_title_zh": "Foot - actualités, mercato, info & vidéo en continu",
+    "candidate_summary_zh": "Retrouvez toute lactualité du football sur LÉquipe"
   },
   {
     "item_id": "norm_374",
@@ -269,60 +230,8 @@
     "language": "fr",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "2026 年世界杯足球赛：新闻、赛程和赛果",
-    "candidate_summary_zh": "关注世界杯足球赛的最新动态"
-  },
-  {
-    "item_id": "norm_383",
-    "source_id": "media_lequipe_football_coupedumonde",
-    "source_name": "L'Équipe Football Coupe du Monde",
-    "title": "De l'euphorie à la prudence",
-    "summary": "",
-    "url": "https://www.lequipe.fr/Football/Article/De-la-fievre-de-mars-aux-hesitations-de-juin-pourquoi-l-euphorie-est-retombee-autour-des-bleus/1684367",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "从狂喜到谨慎",
-    "candidate_summary_zh": "从狂喜到谨慎"
-  },
-  {
-    "item_id": "norm_386",
-    "source_id": "media_lequipe_football_coupedumonde",
-    "source_name": "L'Équipe Football Coupe du Monde",
-    "title": "Le guide des équipes",
-    "summary": "",
-    "url": "https://www.lequipe.fr/collection/guide-cdm-2026/",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "团队指南",
-    "candidate_summary_zh": "团队指南"
-  },
-  {
-    "item_id": "norm_387",
-    "source_id": "media_lequipe_football_coupedumonde",
-    "source_name": "L'Équipe Football Coupe du Monde",
-    "title": "Le guide des joueurs",
-    "summary": "",
-    "url": "https://www.lequipe.fr/special/extra/carte-des-joueurs/",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "玩家指南",
-    "candidate_summary_zh": "玩家指南"
-  },
-  {
-    "item_id": "norm_392",
-    "source_id": "media_lequipe_football_coupedumonde",
-    "source_name": "L'Équipe Football Coupe du Monde",
-    "title": "FranceSénégalmar. 21h00beIN Sports 1, M6",
-    "summary": "",
-    "url": "https://www.lequipe.fr/Football/match-direct/coupe-du-monde/2026/france-senegal-preview/686951",
-    "language": "fr",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "法国-塞内加尔周二 21:00 beIN Sports 1、M6",
-    "candidate_summary_zh": "法国-塞内加尔周二 21:00 beIN Sports 1、M6"
+    "candidate_event_title_zh": "Coupe du monde de football 2026 : actualités, calendrier et résultats",
+    "candidate_summary_zh": "Suivez toute l’actualité de la Coupe du Monde de foot"
   },
   {
     "item_id": "norm_399",
@@ -360,7 +269,7 @@
     "language": "pt",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "2026 年世界杯赛程表和赛事 | ge",
+    "candidate_event_title_zh": "Tabela e jogos da Copa do Mundo 2026 | ge",
     "candidate_summary_zh": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
   },
   {
@@ -373,8 +282,8 @@
     "language": "pt",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "2026 年世界杯赛程表和赛事 | ge",
-    "candidate_summary_zh": "2026 年世界杯赛程表和赛事 | ge"
+    "candidate_event_title_zh": "Tabela e jogos da Copa do Mundo 2026 | ge",
+    "candidate_summary_zh": "Tabela e jogos da Copa do Mundo 2026 | ge"
   },
   {
     "item_id": "norm_422",
@@ -386,7 +295,7 @@
     "language": "es",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "2026 年世界杯",
+    "candidate_event_title_zh": "Mundial 2026",
     "candidate_summary_zh": "Noticias actualizadas las 24 horas"
   },
   {
@@ -399,24 +308,11 @@
     "language": "es",
     "reason": "general_discussion_only",
     "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "2026 年世界杯",
+    "candidate_event_title_zh": "Mundial 2026",
     "candidate_summary_zh": "Noticias actualizadas las 24 horas"
   },
   {
-    "item_id": "norm_448",
-    "source_id": "forum_reddit_soccer",
-    "source_name": "Reddit r/soccer",
-    "title": "[10'] Mohammed Jamhour receives a straight red card for a dangerous challenge on an Indian player",
-    "summary": "India U-17 vs Palestine U-17 FC U-17 Asian Cup Uzbekistan 2027 Qualifiers | GroupE submitted by /u/Mental_Sherbet8768 [link] [comments]",
-    "url": "https://www.reddit.com/r/soccer/comments/1xyf2xe/10_mohammed_jamhour_receives_a_straight_red_card/",
-    "language": "en",
-    "reason": "general_discussion_only",
-    "next_action": "needs_manual_review",
-    "candidate_event_title_zh": "[10] Mohammed Jamhour因对印度球员的危险铲球直接吃到红牌",
-    "candidate_summary_zh": "India U-17 vs Palestine U-17 FC U-17 Asian Cup Uzbekistan 2027 Qualifiers | GroupE submitted by /u/Mental_Sherbet8768 [link] [comments]"
-  },
-  {
-    "item_id": "norm_596",
+    "item_id": "norm_597",
     "source_id": "media_daily_mail_football",
     "source_name": "Daily Mail Football Page",
     "title": "Football & Soccer| Latest Football News and Results | Daily Mail Online",
@@ -429,7 +325,7 @@
     "candidate_summary_zh": "Read about football news including transfers, results and headlines"
   },
   {
-    "item_id": "norm_621",
+    "item_id": "norm_622",
     "source_id": "media_daily_mail_worldcup",
     "source_name": "Daily Mail World Cup Page",
     "title": "2026 FIFA World Cup: Latest News and Updates | Daily Mail Online",
@@ -442,7 +338,7 @@
     "candidate_summary_zh": "FIFA World Cup 2026 - Latest news on the tournament including scores and highlights"
   },
   {
-    "item_id": "norm_646",
+    "item_id": "norm_647",
     "source_id": "media_fourfourtwo_news",
     "source_name": "Four Four Two News",
     "title": "News | FourFourTwo",
@@ -455,7 +351,7 @@
     "candidate_summary_zh": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
   },
   {
-    "item_id": "norm_659",
+    "item_id": "norm_660",
     "source_id": "media_fourfourtwo_news",
     "source_name": "Four Four Two News",
     "title": "News - Page 2 | FourFourTwo",
@@ -468,7 +364,7 @@
     "candidate_summary_zh": "News | FourFourTwo"
   },
   {
-    "item_id": "norm_670",
+    "item_id": "norm_671",
     "source_id": "media_transfermarkt_news",
     "source_name": "Transfermarkt News",
     "title": "World Cup - All news about this competition",
@@ -481,7 +377,7 @@
     "candidate_summary_zh": "Diese Seite enthält die News des Wettbewerbs World Cup"
   },
   {
-    "item_id": "norm_672",
+    "item_id": "norm_673",
     "source_id": "media_transfermarkt_news",
     "source_name": "Transfermarkt News",
     "title": "World Cup - All news about this competition | Page 2",
@@ -494,7 +390,7 @@
     "candidate_summary_zh": "Diese Seite enthält die News des Wettbewerbs World Cup"
   },
   {
-    "item_id": "norm_673",
+    "item_id": "norm_674",
     "source_id": "media_transfermarkt_news",
     "source_name": "Transfermarkt News",
     "title": "World Cup - All news about this competition | Page 2",
@@ -507,7 +403,7 @@
     "candidate_summary_zh": "Diese Seite enthält die News des Wettbewerbs World Cup"
   },
   {
-    "item_id": "norm_674",
+    "item_id": "norm_675",
     "source_id": "media_the_sun_world_cup",
     "source_name": "The Sun World Cup Page",
     "title": "Verifying Device",
@@ -520,7 +416,7 @@
     "candidate_summary_zh": "Verifying Device"
   },
   {
-    "item_id": "norm_675",
+    "item_id": "norm_676",
     "source_id": "media_the_sun_world_cup",
     "source_name": "The Sun World Cup Page",
     "title": "Verifying Device",
@@ -533,7 +429,7 @@
     "candidate_summary_zh": "Verifying Device"
   },
   {
-    "item_id": "norm_676",
+    "item_id": "norm_677",
     "source_id": "media_the_sun_world_cup",
     "source_name": "The Sun World Cup Page",
     "title": "Verifying Device",
@@ -546,7 +442,7 @@
     "candidate_summary_zh": "Verifying Device"
   },
   {
-    "item_id": "norm_677",
+    "item_id": "norm_678",
     "source_id": "media_yahoo_world_cup",
     "source_name": "Yahoo Sport World Cup Page",
     "title": "FIFA World Cup News, Scores, Standings, Schedules, Videos and more - Yahoo Sports",
@@ -559,7 +455,7 @@
     "candidate_summary_zh": "Sports News, Scores, Fantasy Games"
   },
   {
-    "item_id": "norm_702",
+    "item_id": "norm_703",
     "source_id": "media_one_football_world_cup",
     "source_name": "One Football World Cup Page",
     "title": "Check out the latest FIFA World Cup™ results via OneFootball",
@@ -572,7 +468,7 @@
     "candidate_summary_zh": "Check out all the competition news on OneFootball Open menu OneFootballs home page Search Settings Sign In FIFA World Cup™ Germany ‘to use’ Major Tom as World Cup goal song Germany have selected the songs that will play during their 2026 World Cup games, Bild reports"
   },
   {
-    "item_id": "norm_713",
+    "item_id": "norm_714",
     "source_id": "media_one_football_world_cup",
     "source_name": "One Football World Cup Page",
     "title": "Check out the latest FIFA World Cup™ results via OneFootball",
@@ -585,7 +481,7 @@
     "candidate_summary_zh": "Check out all the competition news on OneFootball"
   },
   {
-    "item_id": "norm_715",
+    "item_id": "norm_716",
     "source_id": "media_nbc_sports_world_cup",
     "source_name": "NBC Sports World Cup Page",
     "title": "2026 FIFA World Cup",
@@ -598,7 +494,7 @@
     "candidate_summary_zh": "2026 FIFA Mens World Cup news, live scores, schedules, live streams, stats, standings, bracket and more from NBC Sports See All See All"
   },
   {
-    "item_id": "norm_729",
+    "item_id": "norm_730",
     "source_id": "media_nbc_sports_world_cup",
     "source_name": "NBC Sports World Cup Page",
     "title": "2026 FIFA World Cup",
@@ -611,7 +507,7 @@
     "candidate_summary_zh": "2026 FIFA Mens World Cup news, live scores, schedules, live streams, stats, standings, bracket and more from NBC Sports"
   },
   {
-    "item_id": "norm_730",
+    "item_id": "norm_731",
     "source_id": "media_goal_world_cup",
     "source_name": "Goal World Cup News Page",
     "title": "Latest news, features & gossip from the World Cup | Goal.com US",
@@ -624,7 +520,7 @@
     "candidate_summary_zh": "Uncover the latest in World Cup news with GOAL - read about the latest predictions, transfer rumours, breaking stories, videos and football results World Cup Christian Pulisic revealed he suffered a kick, which ultimately led to his substitution ahead of the second half of the USMNTs 4-1 thrashing over Paraguay in their World Cup home opener"
   },
   {
-    "item_id": "norm_755",
+    "item_id": "norm_756",
     "source_id": "media_fox_sports_world_cup",
     "source_name": "Fox Sports World Cup News Page",
     "title": "FIFA Men's World Cup 2026 News",
@@ -637,7 +533,7 @@
     "candidate_summary_zh": "Stay up-to-date with the latest news from the 2026 FIFA World Cup"
   },
   {
-    "item_id": "norm_780",
+    "item_id": "norm_781",
     "source_id": "media_cbs_sports_world_cup",
     "source_name": "CBS Sports World Cup News Page",
     "title": "2026 FIFA World Cup News, Scores and Standings",
@@ -650,7 +546,7 @@
     "candidate_summary_zh": "Get the latest news, live coverage, scores and information for the 2026 FIFA World Cup on CBSSports.com"
   },
   {
-    "item_id": "norm_805",
+    "item_id": "norm_806",
     "source_id": "media_ap_news_soccer",
     "source_name": "AP News Soccer",
     "title": "Soccer",
@@ -663,7 +559,7 @@
     "candidate_summary_zh": "Check out the latest soccer news surrounding the players, league, and scheduled games"
   },
   {
-    "item_id": "norm_830",
+    "item_id": "norm_831",
     "source_id": "media_bein_sports_football",
     "source_name": "beIN SPORTS Football",
     "title": "Soccer",
@@ -676,7 +572,7 @@
     "candidate_summary_zh": "sport"
   },
   {
-    "item_id": "norm_855",
+    "item_id": "norm_856",
     "source_id": "media_supersport_football",
     "source_name": "SuperSport Football",
     "title": "Football Home - SuperSport",
@@ -689,7 +585,7 @@
     "candidate_summary_zh": "Latest football news, scores, and updates from SuperSport"
   },
   {
-    "item_id": "norm_877",
+    "item_id": "norm_878",
     "source_id": "media_supersport_football",
     "source_name": "SuperSport Football",
     "title": "Football Home - SuperSport",
@@ -702,7 +598,7 @@
     "candidate_summary_zh": "Latest football news, scores, and updates from SuperSport"
   },
   {
-    "item_id": "norm_878",
+    "item_id": "norm_879",
     "source_id": "media_abola_futebol",
     "source_name": "A Bola Futebol",
     "title": "Futebol - Notícias, transferências e resultados ao vivo | A Bola",
@@ -715,7 +611,7 @@
     "candidate_summary_zh": "Acompanhe as últimas notícias, curiosidades, transferências e resultados ao vivo do mundo do futebol no portal A Bola"
   },
   {
-    "item_id": "norm_892",
+    "item_id": "norm_893",
     "source_id": "media_abola_futebol",
     "source_name": "A Bola Futebol",
     "title": "Página 2 sobre futebol - Notícias, transferências e resultados ao vivo | A Bola",
